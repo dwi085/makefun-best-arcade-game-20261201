@@ -1,0 +1,40 @@
+/* Emberfall — page chrome only; the whole game is drawn on the canvas. */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #070510;
+  color: #f5e9c9;
+  font-family: "Trebuchet MS", "Segoe UI", Verdana, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#stage {
+  width: min(960px, 96vw);
+  text-align: center;
+}
+
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 2px solid #3a2b5c;
+  border-radius: 10px;
+  background: #0b0716;
+  box-shadow: 0 0 42px rgba(255, 150, 40, 0.18), 0 0 90px rgba(90, 40, 180, 0.25);
+  cursor: none;
+}
+
+#hint {
+  margin: 10px 0 0;
+  font-size: 13px;
+  letter-spacing: 0.04em;
+  color: #9d8fc0;
+}
